@@ -1,0 +1,80 @@
+{
+  "source": "https://geos-chem.s3.us-west-2.amazonaws.com/CHEM_INPUTS/",
+  "files": [
+    {
+      "path": "APM_data_201906/TIMN_TROP201706/TIMN_1H2SO4.txt",
+      "bytes": 321,
+      "md5": "480688505580a73dfd183a3f38b8d3a0"
+    },
+    {
+      "path": "APM_data_201906/TIMN_TROP201706/TIMN_2RH.txt",
+      "bytes": 261,
+      "md5": "b758880e47e69fb3214187e6741c2f4f"
+    },
+    {
+      "path": "APM_data_201906/TIMN_TROP201706/TIMN_3T.txt",
+      "bytes": 391,
+      "md5": "c548df474068afe3b2b2ac36622b726e"
+    },
+    {
+      "path": "APM_data_201906/TIMN_TROP201706/TIMN_4Q.txt",
+      "bytes": 91,
+      "md5": "e6b83dc596ec99509cf3109c40c2d21a"
+    },
+    {
+      "path": "APM_data_201906/TIMN_TROP201706/TIMN_5S.txt",
+      "bytes": 21,
+      "md5": "13ea7c17664318542d2a2c9a5c0c5b67"
+    },
+    {
+      "path": "APM_data_201906/TIMN_TROP201706/TIMN_6B.txt",
+      "bytes": 331,
+      "md5": "782deb6a0a7254ef058d462d18437a48"
+    },
+    {
+      "path": "APM_data_201906/TIMN_TROP201706/TIMN_J6D.txt",
+      "bytes": 174069324,
+      "md5": "ccab35d0f2dc28b28d97e8a85a18a922"
+    },
+    {
+      "path": "APM_data_201906/TIMN_TROP201706/TIMN_Rstar4D.txt",
+      "bytes": 5387382,
+      "md5": "18dc73be045f9878cfb0756d23d94977"
+    },
+    {
+      "path": "APM_data_201906/YCK140609/Yu_CK_1R1.txt",
+      "bytes": 1152,
+      "md5": "a0ff009d20931e8897ef49d8a0a1a775"
+    },
+    {
+      "path": "APM_data_201906/YCK140609/Yu_CK_2D1.txt",
+      "bytes": 27,
+      "md5": "919c07744f544d508cba416008377b5b"
+    },
+    {
+      "path": "APM_data_201906/YCK140609/Yu_CK_3R2.txt",
+      "bytes": 1152,
+      "md5": "a0ff009d20931e8897ef49d8a0a1a775"
+    },
+    {
+      "path": "APM_data_201906/YCK140609/Yu_CK_4D2.txt",
+      "bytes": 27,
+      "md5": "919c07744f544d508cba416008377b5b"
+    },
+    {
+      "path": "APM_data_201906/YCK140609/Yu_CK_5T.txt",
+      "bytes": 72,
+      "md5": "762a8c9a2591d334cd94118482807ff2"
+    },
+    {
+      "path": "APM_data_201906/YCK140609/Yu_CK_6P.txt",
+      "bytes": 189,
+      "md5": "9ce6e18bc481ce4d823b105fffab91e3"
+    },
+    {
+      "path": "APM_data_201906/YCK140609/Yu_CK_7CK.txt",
+      "bytes": 222953472,
+      "md5": "0e1c1646882b44647ffa2210c1f3bd38"
+    }
+  ]
+}

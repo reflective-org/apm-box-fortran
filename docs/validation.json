@@ -1,0 +1,63 @@
+{
+  "date": "2026-10-22",
+  "compiler": "GNU Fortran (Homebrew GCC 16.1.0) 16.1.0",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "tests": {
+    "optimized": "26 passed",
+    "debug_bounds_fpe": "26 passed"
+  },
+  "duration_s": 600.0,
+  "dt_s": 1.0,
+  "cases": {
+    "none": {
+      "time_s": 600.0,
+      "number_cm3": 999.9999999999999,
+      "acid_cm3": 10000000.0,
+      "particle_volume_cm3_cm3": 9.098899194043018e-14,
+      "nucleated_cm3": 0.0,
+      "condensed_molecules_cm3": 0.0,
+      "relative_budget_error": 0.0,
+      "max_sampled_relative_budget_error": 0.0
+    },
+    "coagulation": {
+      "time_s": 600.0,
+      "number_cm3": 999.2475783847985,
+      "acid_cm3": 10000000.0,
+      "particle_volume_cm3_cm3": 9.098899194043028e-14,
+      "nucleated_cm3": 0.0,
+      "condensed_molecules_cm3": 0.0,
+      "relative_budget_error": 1.0944409783854267e-15,
+      "max_sampled_relative_budget_error": 1.3376500846932993e-15
+    },
+    "condensation": {
+      "time_s": 600.0,
+      "number_cm3": 999.9999999999994,
+      "acid_cm3": 7889185.262171452,
+      "particle_volume_cm3_cm3": 9.118693107454062e-14,
+      "nucleated_cm3": 0.0,
+      "condensed_molecules_cm3": 2110814.7378326743,
+      "relative_budget_error": 6.943619985089762e-14,
+      "max_sampled_relative_budget_error": 6.943619985089762e-14
+    },
+    "nucleation": {
+      "time_s": 600.0,
+      "number_cm3": 1000.7489499645277,
+      "acid_cm3": 9999992.77372255,
+      "particle_volume_cm3_cm3": 9.098899261806573e-14,
+      "nucleated_cm3": 0.7489499645278034,
+      "condensed_molecules_cm3": 0.0,
+      "relative_budget_error": 1.216045531539363e-16,
+      "max_sampled_relative_budget_error": 1.216045531539363e-16
+    },
+    "all": {
+      "time_s": 600.0,
+      "number_cm3": 999.6355555515534,
+      "acid_cm3": 7889395.257827073,
+      "particle_volume_cm3_cm3": 9.118691138244809e-14,
+      "nucleated_cm3": 0.40768341551831333,
+      "condensed_molecules_cm3": 2110600.8086268427,
+      "relative_budget_error": 6.481522683104805e-14,
+      "max_sampled_relative_budget_error": 6.481522683104805e-14
+    }
+  }
+}
